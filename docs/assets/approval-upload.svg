@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Approval and upload safety simulation</title>
+  <desc id="desc">A diagram showing one-shot Telegram approvals and safe workspace file uploads.</desc>
+  <rect width="1200" height="680" fill="#fffaf5"/>
+  <text x="70" y="78" fill="#0f172a" font-family="Inter, system-ui" font-size="34" font-weight="800">Approvals and File Uploads</text>
+  <text x="70" y="114" fill="#64748b" font-family="Inter, system-ui" font-size="18">Two high-trust workflows with explicit safety boundaries</text>
+
+  <rect x="70" y="160" width="500" height="420" rx="22" fill="#ffffff" stroke="#fed7aa"/>
+  <text x="110" y="220" fill="#0f172a" font-family="Inter, system-ui" font-size="24" font-weight="800">One-shot approval</text>
+  <text x="110" y="262" fill="#475569" font-family="Inter, system-ui" font-size="16">Codex asks for command execution, file changes,</text>
+  <text x="110" y="286" fill="#475569" font-family="Inter, system-ui" font-size="16">or additional permissions.</text>
+  <rect x="110" y="328" width="390" height="132" rx="18" fill="#fffbeb" stroke="#fbbf24"/>
+  <text x="136" y="362" fill="#78350f" font-family="Inter, system-ui" font-size="16" font-weight="700">#m9 needs approval</text>
+  <text x="136" y="390" fill="#78350f" font-family="SFMono-Regular, Menlo, monospace" font-size="13">command: npm test</text>
+  <rect x="136" y="414" width="110" height="30" rx="10" fill="#16a34a"/>
+  <text x="158" y="435" fill="#ffffff" font-family="Inter, system-ui" font-size="13" font-weight="700">Allow once</text>
+  <rect x="258" y="414" width="85" height="30" rx="10" fill="#dc2626"/>
+  <text x="284" y="435" fill="#ffffff" font-family="Inter, system-ui" font-size="13" font-weight="700">Deny</text>
+  <rect x="355" y="414" width="82" height="30" rx="10" fill="#475569"/>
+  <text x="376" y="435" fill="#ffffff" font-family="Inter, system-ui" font-size="13" font-weight="700">Cancel</text>
+  <text x="110" y="510" fill="#9a3412" font-family="Inter, system-ui" font-size="15" font-weight="700">No permanent rules. No full-session grants.</text>
+
+  <rect x="630" y="160" width="500" height="420" rx="22" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="670" y="220" fill="#0f172a" font-family="Inter, system-ui" font-size="24" font-weight="800">Safe file upload</text>
+  <text x="670" y="262" fill="#475569" font-family="Inter, system-ui" font-size="16">Telegram can request files from the active workspace.</text>
+  <rect x="670" y="318" width="390" height="72" rx="18" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="696" y="362" fill="#1e3a8a" font-family="SFMono-Regular, Menlo, monospace" font-size="16">/upload docs/report.pdf</text>
+  <path d="M740 430 H990" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="740" cy="430" r="10" fill="#22c55e"/>
+  <circle cx="865" cy="430" r="10" fill="#22c55e"/>
+  <circle cx="990" cy="430" r="10" fill="#ef4444"/>
+  <text x="692" y="470" fill="#166534" font-family="Inter, system-ui" font-size="14">workspace root</text>
+  <text x="827" y="470" fill="#166534" font-family="Inter, system-ui" font-size="14">real file</text>
+  <text x="940" y="470" fill="#991b1b" font-family="Inter, system-ui" font-size="14">outside path</text>
+  <text x="670" y="525" fill="#075985" font-family="Inter, system-ui" font-size="15" font-weight="700">Rejects ../ escapes, external symlinks, and oversized files.</text>
+</svg>

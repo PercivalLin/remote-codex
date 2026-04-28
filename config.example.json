@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "telegram": {
+    "botToken": "123456:replace-me",
+    "allowedChatIds": ["123456789"],
+    "allowedUserIds": [],
+    "allowWorkspaceManagement": false,
+    "proxy": {
+      "url": "",
+      "tlsRejectUnauthorized": true
+    },
+    "pollTimeoutSeconds": 25,
+    "dropPendingUpdates": true,
+    "stream": true,
+    "streamIntervalMs": 3000,
+    "maxUploadBytes": 47185920
+  },
+  "codex": {
+    "workdir": "/absolute/path/to/default-workspace",
+    "projects": {
+      "api": "/absolute/path/to/api-workspace",
+      "web": "/absolute/path/to/web-workspace"
+    },
+    "defaultProject": "default",
+    "bin": "/Applications/Codex.app/Contents/Resources/codex",
+    "executor": "app-server",
+    "autoOpenApp": true,
+    "approvalPolicy": "never",
+    "approvalTimeoutMs": 600000,
+    "sandbox": "workspace-write",
+    "model": "",
+    "maxRunMs": 1800000,
+    "maxPromptChars": 12000
+  }
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="740" viewBox="0 0 684 740" role="img" aria-labelledby="title desc">
+  <title id="title">Remote Codex Telegram help example</title>
+  <desc id="desc">A Telegram conversation showing the /help command and the Remote Codex command list in Chinese.</desc>
+  <defs>
+    <linearGradient id="outgoing" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#4f8bc7"/>
+      <stop offset="1" stop-color="#366da5"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#07111f" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="684" height="740" fill="#13202e"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <path d="M456 0 H640 C660 0 674 16 674 35 C674 43 679 51 684 56 C672 55 662 51 654 45 C648 52 639 56 628 56 H456 C436 56 431 36 437 22 C443 8 454 0 456 0Z" fill="url(#outgoing)"/>
+    <text x="479" y="36" fill="#65c7ff" font-size="26">/help</text>
+    <text x="550" y="37" fill="#f1f7ff" font-size="23">19:25</text>
+    <path d="M602 30 l8 8 l18 -20" fill="none" stroke="#cfe9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M615 30 l8 8 l18 -20" fill="none" stroke="#cfe9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g filter="url(#shadow)">
+      <path d="M14 65 H560 C580 65 596 81 596 101 V704 C596 724 580 740 560 740 H42 C29 740 20 744 0 756 C7 743 14 731 14 715 V101 C14 81 30 65 50 65Z" fill="#213244"/>
+      <text x="37" y="106" fill="#ffffff" font-size="26">Remote Codex 可用命令:</text>
+
+      <g font-size="26">
+        <text x="37" y="170" fill="#66c2ff">/id</text><text x="78" y="170" fill="#ffffff"> 获取当前 chat id</text>
+        <text x="37" y="202" fill="#66c2ff">/codex</text><text x="127" y="202" fill="#ffffff"> &lt;任务&gt; 新建一次 Codex 任务</text>
+        <text x="37" y="234" fill="#66c2ff">/continue</text><text x="156" y="234" fill="#ffffff"> &lt;任务&gt; 续接最近一次 Codex 会话</text>
+        <text x="37" y="266" fill="#66c2ff">/workspaces</text><text x="181" y="266" fill="#ffffff"> 查看可切换工作区</text>
+        <text x="37" y="298" fill="#66c2ff">/workspace</text><text x="169" y="298" fill="#ffffff"> &lt;别名&gt; 切换当前会话工作区</text>
+        <text x="37" y="330" fill="#66c2ff">/where</text><text x="118" y="330" fill="#ffffff"> 查看当前工作区</text>
+        <text x="37" y="362" fill="#66c2ff">/status</text><text x="123" y="362" fill="#ffffff"> 查看当前任务</text>
+        <text x="37" y="394" fill="#66c2ff">/cancel</text><text x="129" y="394" fill="#ffffff"> 停止当前任务</text>
+        <text x="37" y="426" fill="#66c2ff">/upload</text><text x="131" y="426" fill="#ffffff"> &lt;路径&gt; 上传当前工作区里的文件到</text>
+        <text x="37" y="458" fill="#ffffff">Telegram</text>
+        <text x="37" y="490" fill="#ffffff">直接发送文档/图片：保存到当前工作区的</text>
+        <text x="37" y="522" fill="#ffffff">remote-codex-inbox/</text>
+        <text x="37" y="554" fill="#ffffff">发送文档/图片并加说明：保存后自动让 Codex</text>
+        <text x="37" y="586" fill="#ffffff">处理</text>
+        <text x="37" y="618" fill="#66c2ff">/approval</text><text x="148" y="618" fill="#ffffff"> 查看审批策略</text>
+        <text x="37" y="684" fill="#ffffff">授权后，直接发普通文字也会作为新的 Codex</text>
+        <text x="37" y="716" fill="#ffffff">任务执行。</text>
+      </g>
+      <text x="512" y="716" fill="#c8d4e4" font-size="22">19:25</text>
+    </g>
+  </g>
+</svg>

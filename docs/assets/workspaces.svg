@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Workspace management simulation</title>
+  <desc id="desc">Terminal examples for adding, creating, listing, setting default, and removing workspaces.</desc>
+  <rect width="1200" height="680" fill="#f8fafc"/>
+  <text x="70" y="76" fill="#0f172a" font-family="Inter, system-ui" font-size="34" font-weight="800">Workspace Allowlist</text>
+  <text x="70" y="112" fill="#475569" font-family="Inter, system-ui" font-size="18">Only configured workspace paths can be used from Telegram</text>
+
+  <rect x="70" y="155" width="650" height="440" rx="18" fill="#111827"/>
+  <circle cx="105" cy="190" r="8" fill="#ef4444"/>
+  <circle cx="132" cy="190" r="8" fill="#f59e0b"/>
+  <circle cx="159" cy="190" r="8" fill="#22c55e"/>
+  <text x="95" y="240" fill="#e5e7eb" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ remote-codex workspaces add api /Users/you/projects/api</text>
+  <text x="95" y="272" fill="#86efac" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Added workspace 'api' -&gt; /Users/you/projects/api</text>
+  <text x="95" y="326" fill="#e5e7eb" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ remote-codex workspaces create scratch /Users/you/projects/scratch</text>
+  <text x="95" y="358" fill="#86efac" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Created workspace 'scratch' -&gt; /Users/you/projects/scratch</text>
+  <text x="95" y="412" fill="#e5e7eb" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ remote-codex workspaces set-default api</text>
+  <text x="95" y="444" fill="#86efac" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Default workspace set to 'api'</text>
+  <text x="95" y="498" fill="#e5e7eb" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ remote-codex workspaces</text>
+  <text x="95" y="530" fill="#bfdbfe" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">default        /Users/you/project</text>
+  <text x="95" y="558" fill="#bfdbfe" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="15">api (default)  /Users/you/projects/api</text>
+
+  <rect x="790" y="155" width="340" height="440" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="825" y="210" fill="#0f172a" font-family="Inter, system-ui" font-size="22" font-weight="800">Rules</text>
+  <text x="825" y="260" fill="#334155" font-family="Inter, system-ui" font-size="16">1. default is reserved</text>
+  <text x="825" y="298" fill="#334155" font-family="Inter, system-ui" font-size="16">2. add requires existing directory</text>
+  <text x="825" y="336" fill="#334155" font-family="Inter, system-ui" font-size="16">3. create makes the directory</text>
+  <text x="825" y="374" fill="#334155" font-family="Inter, system-ui" font-size="16">4. remove never deletes files</text>
+  <text x="825" y="412" fill="#334155" font-family="Inter, system-ui" font-size="16">5. Telegram can only switch here</text>
+  <rect x="825" y="480" width="255" height="56" rx="14" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="848" y="515" fill="#155e75" font-family="Inter, system-ui" font-size="15" font-weight="700">Run remote-codex config validate</text>
+</svg>

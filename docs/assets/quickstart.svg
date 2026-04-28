@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Remote Codex quickstart flow</title>
+  <desc id="desc">Six steps from local installation to authorizing Telegram and sending a Codex task.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#0f766e"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" fill="#fbfbfd"/>
+  <text x="70" y="76" fill="#0f172a" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800">Quickstart Simulation</text>
+  <text x="70" y="112" fill="#475569" font-family="Inter, system-ui" font-size="18">Bootstrap with token first, then discover chat id, authorize, and run tasks</text>
+
+  <g font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif">
+    <g filter="url(#shadow)">
+      <rect x="70" y="160" width="320" height="120" rx="18" fill="#ffffff"/>
+      <circle cx="110" cy="205" r="22" fill="#ccfbf1"/>
+      <text x="103" y="213" fill="#0f766e" font-size="22" font-weight="800">1</text>
+      <text x="145" y="198" fill="#0f172a" font-size="20" font-weight="750">Install</text>
+      <text x="145" y="228" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="13">npm install &amp;&amp; npm run build</text>
+      <text x="145" y="252" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="13">npm install -g .</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="450" y="160" width="320" height="120" rx="18" fill="#ffffff"/>
+      <circle cx="490" cy="205" r="22" fill="#ccfbf1"/>
+      <text x="483" y="213" fill="#0f766e" font-size="22" font-weight="800">2</text>
+      <text x="525" y="198" fill="#0f172a" font-size="20" font-weight="750">Initialize token</text>
+      <text x="525" y="228" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="14">remote-codex init</text>
+      <text x="525" y="252" fill="#64748b" font-family="Inter, system-ui" font-size="13">leave chat id blank first</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="830" y="160" width="320" height="120" rx="18" fill="#ffffff"/>
+      <circle cx="870" cy="205" r="22" fill="#ccfbf1"/>
+      <text x="863" y="213" fill="#0f766e" font-size="22" font-weight="800">3</text>
+      <text x="905" y="198" fill="#0f172a" font-size="20" font-weight="750">Check Telegram</text>
+      <text x="905" y="232" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="14">remote-codex telegram-test</text>
+    </g>
+
+    <path d="M396 220 H440" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M776 220 H820" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g filter="url(#shadow)">
+      <rect x="70" y="390" width="320" height="140" rx="18" fill="#ffffff"/>
+      <circle cx="110" cy="435" r="22" fill="#ccfbf1"/>
+      <text x="103" y="443" fill="#0f766e" font-size="22" font-weight="800">4</text>
+      <text x="145" y="428" fill="#0f172a" font-size="20" font-weight="750">Start service</text>
+      <text x="145" y="462" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="13">remote-codex service install</text>
+      <text x="145" y="486" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="13">remote-codex service start</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="450" y="390" width="320" height="140" rx="18" fill="#ffffff"/>
+      <circle cx="490" cy="435" r="22" fill="#ccfbf1"/>
+      <text x="483" y="443" fill="#0f766e" font-size="22" font-weight="800">5</text>
+      <text x="525" y="428" fill="#0f172a" font-size="20" font-weight="750">Get chat id</text>
+      <text x="525" y="462" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="13">Telegram: /id</text>
+      <text x="525" y="486" fill="#64748b" font-family="Inter, system-ui" font-size="13">only /id works before allowlist</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="830" y="390" width="320" height="140" rx="18" fill="#ffffff"/>
+      <circle cx="870" cy="435" r="22" fill="#ccfbf1"/>
+      <text x="863" y="443" fill="#0f766e" font-size="22" font-weight="800">6</text>
+      <text x="905" y="428" fill="#0f172a" font-size="20" font-weight="750">Authorize and use</text>
+      <text x="905" y="458" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="12">config add telegram.allowedChatIds</text>
+      <text x="905" y="480" fill="#334155" font-family="SFMono-Regular, Menlo, monospace" font-size="12">service restart; /codex fix tests</text>
+    </g>
+
+    <path d="M396 460 H440" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M776 460 H820" stroke="#0f766e" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M990 292 C990 340 110 340 110 380" stroke="#0f766e" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="70" y="625" width="1080" height="70" rx="18" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="100" y="668" fill="#166534" font-family="Inter, system-ui" font-size="18" font-weight="700">Result:</text>
+  <text x="165" y="668" fill="#166534" font-family="Inter, system-ui" font-size="18">Codex runs locally, Telegram receives progress and the final answer, and Codex App can open the thread.</text>
+</svg>

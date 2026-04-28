@@ -1,0 +1,56 @@
+{
+  "name": "remote-codex",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Run local Codex tasks from trusted Telegram chats.",
+  "type": "commonjs",
+  "main": "dist/cli.js",
+  "bin": {
+    "remote-codex": "dist/cli.js"
+  },
+  "files": [
+    "dist/",
+    "docs/assets/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "config.example.json",
+    "launchd.remote-codex.plist.example"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc && node -e \"require('node:fs').chmodSync('dist/cli.js', 0o755)\"",
+    "init": "node dist/cli.js init",
+    "start": "node dist/cli.js run",
+    "config": "node dist/cli.js config",
+    "logs": "node dist/cli.js logs",
+    "simulate": "node dist/cli.js simulate",
+    "workspaces": "node dist/cli.js workspaces",
+    "doctor": "node dist/cli.js doctor",
+    "telegram:test": "node dist/cli.js telegram-test",
+    "check": "tsc --noEmit",
+    "test": "npm run check && npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "codex-cli",
+    "telegram",
+    "automation",
+    "remote-control",
+    "app-server",
+    "developer-tools",
+    "local-first",
+    "macos"
+  ],
+  "author": "PercivalLin (@PercivalLin)",
+  "license": "SEE LICENSE IN LICENSE",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}

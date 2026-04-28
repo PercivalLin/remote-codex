@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Remote Codex overview</title>
+  <desc id="desc">Telegram connects to Remote Codex CLI on a Mac, which runs Codex in allowed local workspaces and sends results back.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#2563eb"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="620" fill="#f7f8fb"/>
+  <text x="70" y="76" fill="#0f172a" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800">Remote Codex</text>
+  <text x="70" y="112" fill="#475569" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Control local Codex workspaces from trusted Telegram chats</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="170" width="230" height="210" rx="18" fill="#ffffff"/>
+    <rect x="88" y="188" width="54" height="54" rx="16" fill="#dbeafe"/>
+    <text x="105" y="225" fill="#2563eb" font-family="Inter, system-ui" font-size="28" font-weight="800">T</text>
+    <text x="90" y="275" fill="#0f172a" font-family="Inter, system-ui" font-size="22" font-weight="750">Telegram</text>
+    <text x="90" y="310" fill="#475569" font-family="Inter, system-ui" font-size="15">/codex fix the bug</text>
+    <text x="90" y="335" fill="#475569" font-family="Inter, system-ui" font-size="15">/continue add tests</text>
+    <text x="90" y="360" fill="#475569" font-family="Inter, system-ui" font-size="15">/upload README.md</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="390" y="150" width="300" height="250" rx="18" fill="#ffffff"/>
+    <rect x="410" y="170" width="260" height="54" rx="14" fill="#111827"/>
+    <text x="430" y="204" fill="#e5e7eb" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="16">$ remote-codex run</text>
+    <text x="420" y="270" fill="#0f172a" font-family="Inter, system-ui" font-size="22" font-weight="750">Remote Codex CLI</text>
+    <text x="420" y="306" fill="#475569" font-family="Inter, system-ui" font-size="15">poll Telegram updates</text>
+    <text x="420" y="331" fill="#475569" font-family="Inter, system-ui" font-size="15">queue and cancel jobs</text>
+    <text x="420" y="356" fill="#475569" font-family="Inter, system-ui" font-size="15">route approvals and uploads</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="780" y="130" width="350" height="145" rx="18" fill="#ffffff"/>
+    <text x="810" y="182" fill="#0f172a" font-family="Inter, system-ui" font-size="22" font-weight="750">Allowed Workspaces</text>
+    <text x="810" y="218" fill="#475569" font-family="Inter, system-ui" font-size="15">default  /Users/you/project</text>
+    <text x="810" y="243" fill="#475569" font-family="Inter, system-ui" font-size="15">api      /Users/you/api</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="780" y="335" width="350" height="145" rx="18" fill="#ffffff"/>
+    <text x="810" y="386" fill="#0f172a" font-family="Inter, system-ui" font-size="22" font-weight="750">Codex App / CLI</text>
+    <text x="810" y="422" fill="#475569" font-family="Inter, system-ui" font-size="15">app-server thread</text>
+    <text x="810" y="447" fill="#475569" font-family="Inter, system-ui" font-size="15">codex://threads/&lt;thread-id&gt;</text>
+  </g>
+
+  <path d="M310 275 C340 275 350 275 380 275" stroke="#2563eb" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M700 250 C730 215 740 205 770 205" stroke="#2563eb" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M700 330 C730 370 740 395 770 405" stroke="#2563eb" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M390 350 C325 470 220 465 185 390" stroke="#2563eb" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="70" y="505" width="1060" height="72" rx="18" fill="#ecfeff" stroke="#67e8f9"/>
+  <text x="100" y="548" fill="#155e75" font-family="Inter, system-ui" font-size="18" font-weight="700">Safety boundary:</text>
+  <text x="252" y="548" fill="#155e75" font-family="Inter, system-ui" font-size="18">allowed chats, allowed users, workspace allowlist, one-shot approvals, safe file upload paths</text>
+</svg>
